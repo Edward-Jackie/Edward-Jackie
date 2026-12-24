@@ -1,6 +1,4 @@
 - 👋 Hi, Here's @Edward-Jackie
-- 👀 I’m interested in Coding
-- 🌱 Still learning Golang、Java and Vue
 - 📫 You can reach me by my mail : iamedj0603@gmail.com
 
 <!---
